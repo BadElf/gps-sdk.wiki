@@ -2,7 +2,7 @@
 The Bad Elf GPS SDK is currently tested for support on iOS, Android, Windows Surface 2 & 3. Other platforms may be used, however Bad Elf does not provide support for other platforms at this time.
 
 ## I'm developing on iOS and iTunes Connect rejected my app during review because of an `Unsupported Accessory Bundle Identifier`, What gives?
-Before your iOS app can be succuessfully submitted to Apple for review, you must have your iOS app whitelisted by Bad Elf. This process is free and can take around a week, so we strongly suggest planning ahead and NOT submitting your app to iTunes Connect until you have recieved whitelisting approval from us. Please see the [wiki regarding iOS App Whitelisting](#) for more information.
+Before your iOS app can be succuessfully submitted to Apple for review, you must have your iOS app whitelisted by Bad Elf. This process is free and can take around a week, so we strongly suggest planning ahead and NOT submitting your app to iTunes Connect until you have recieved whitelisting approval from us. Please see the [wiki regarding iOS App Whitelisting](https://github.com/BadElf/gps-sdk/wiki/iOS-Whitelisting-Guide) for more information.
 
 ## How long does iOS whitelisting take?
 We have to submit your app's information to our Apple MFi team and that can take a few days to around a week for them to update everything, so plan accordingly with your release schedule.
