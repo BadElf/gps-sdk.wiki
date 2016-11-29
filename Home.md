@@ -2,7 +2,6 @@ Welcome to the wiki for the Bad Elf GPS SDK. This wiki contains information rele
 
 # The Basics
 * Read the [Getting Started Guide](#) and [README](https://github.com/BadElf/gps-sdk/blob/master/README.md) documents.
-* Look through the [FAQ](#) for answers to the most commonly-asked questions about the Bad Elf GPS SDK.
+* Look through the [FAQ](https://github.com/BadElf/gps-sdk/wiki/FAQ) for answers to the most commonly-asked questions about the Bad Elf GPS SDK.
 * Only submit [issues on Github](https://github.com/BadElf/gps-sdk/issues/new), please!
-
 
