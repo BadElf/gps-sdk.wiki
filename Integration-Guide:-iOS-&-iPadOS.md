@@ -1,5 +1,20 @@
 All Bad Elf GNSS/GPS receivers are certified via Apple's [Made for iOS (MFi) program](https://mfi.apple.com), so any location-based app can use our position data via the iOS CoreLocation framework without any additional work.  If your app works with the internal GPS, it works with our receivers as well.
 
+### SKU Compatibility
+| Model Name | SKU | EA Modern<br>(`com.bad-elf.gnss`) | EA Legacy<br>(`com.bad-elf.gps`) | Configuration & FW Updates |
+| ---------- | --- | --------------------------------- | -------------------------------- | -------------------------- |
+| Bad Elf Flex Mini (Standard) | BE-GPS-2500 | NMEA (out) | DNU | Flex app,<br>USB-C to PC/Mac |
+| Bad Elf Flex Mini (Extreme) | BE-GPS-3500 | NMEA (out)<br>RTCM (in) | DNU | Flex app,<br>USB-C to PC/Mac |
+| Bad Elf Flex (Standard) | BE-GPS-5500 | NMEA (out) | DNU | Flex app,<br>USB key w/ OTG adapter |
+| Bad Elf Flex (Extreme) | BE-GPS-6500 | NMEA (out)<br>RTCM (in) | DNU | Flex app,<br>USB key w/ OTG adapter|
+| Legacy/EOL Models: |
+| Bad Elf GNSS Surveyor | BE-GPS-3300 | --- | NMEA (out) | USB FAT drive mode<br>Bad Elf GPS app (iOS)
+| Bad Elf Pro+ | BE-GPS-2300 | --- | NMEA (out) | USB FAT drive mode<br>Bad Elf GPS app (iOS)
+| Bad Elf Pro | BE-GPS-2200 | --- | NMEA (out) | Bad Elf GPS app (iOS)
+| Bad Elf GPS Lightning | BE-GPS-1008 | --- | NMEA (out) via Lightning port  | Bad Elf GPS app (iOS)
+
+* DNU - Do not use, only for legacy apps and may be disabled in future FW updates
+
 For iOS/iPadOS app developers wanting to enable direct communications with our current or legacy GPS/GNSS receivers, follow the steps below:
 
 
