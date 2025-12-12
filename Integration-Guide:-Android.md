@@ -1,7 +1,7 @@
 ### Bad Elf Product Compatibility w/ Android
 
-| Model Name | SKU(s)  | Bluetooth | USB | Configuration & FW Updates |
-| --- | --- | --- | --- | --- | --- |
+| Model Name | SKU  | Bluetooth | USB | Configuration & FW Updates |
+| ---------- | ---- | --------- | --- | -------------------------- |
 | Bad Elf Flex Mini | BE-GPS-2500,<br>BE-GPS-3500 | NMEA (out)<br>RTCM (in) | NMEA (out)<br>RTCM (in) | Flex app (iOS/Android)<br>Config via NMEA |
 | Bad Elf Flex | BE-GPS-5500,<br/>BE-GPS-6500 | NMEA (out)<br>RTCM (in) | NMEA (out)<br>RTCM (in)  |Flex app (iOS/Android)<br> USB key w/ OTG adapter | 
 | Legacy/EOL Models: |
