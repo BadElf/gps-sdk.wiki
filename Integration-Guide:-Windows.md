@@ -2,10 +2,8 @@
 
 | Model Name | SKU  | Bluetooth | USB | Configuration & FW Updates |
 | ---------- | ---- | --------- | --- | -------------------------- |
-| Bad Elf Flex Mini (Standard) | BE-GPS-2500 | NMEA (out) | NMEA (out) | NMEA command via COM port<br> Flex app (iOS/Android) |
-| Bad Elf Flex Mini (Extreme) | BE-GPS-3500 | NMEA (out)<br>RTCM (in) | NMEA (out)<br>RTCM (in) | NMEA command via COM port<br>Flex app (iOS/Android) |
-| Bad Elf Flex (Standard) | BE-GPS-5500 | NMEA (out) | NMEA (out) | USB key w/ OTG adapter<br>Flex app (iOS/Android) |
-| Bad Elf Flex (Extreme) | BE-GPS-6500 | NMEA (out)<br>RTCM (in) | NMEA (out)<br>RTCM (in)  | USB key w/ OTG adapter<br>Flex app (iOS/Android) | 
+| Bad Elf Flex Mini | BE-GPS-2500,<br>BE-GPS-3500 | NMEA (out)<br>RTCM (in) | NMEA (out)<br>RTCM (in) | NMEA command via COM port<br>Flex app (iOS/Android) |
+| Bad Elf Flex | BE-GPS-5500,<br/>BE-GPS-6500 | NMEA (out)<br>RTCM (in) | NMEA (out)<br>RTCM (in)  | USB key w/ OTG adapter<br>Flex app (iOS/Android) | 
 | Legacy/EOL Models: |
 | Bad Elf GNSS Surveyor | BE-GPS-3300 | NMEA (out) | NMEA (out) | USB FAT drive mode<br>Bad Elf GPS app (iOS)
 | Bad Elf Pro+ | BE-GPS-2300 | NMEA (out) | NMEA (out)  | USB FAT drive mode<br>Bad Elf GPS app (iOS)
@@ -21,7 +19,7 @@ Bad Elf's external GNSS receivers can be connected to Windows tablets/laptops vi
 
 In both cases, once the Bad Elf GNSS receiver has been paired/connected, Windows will assign one or more COM ports that can be used by apps to communicate with the GNSS receiver.  The COM port assignments are visible via the Windows **Device Manager** utility.
 
-> A Bluetooth pairing will usually result in two COM ports. The first is for outgoing connections (from the Windows device to the GNSS receiver), and is the one that apps should use.  The second COM port is for incoming connections (from the GNSS receiver to Windows).  This flow is not supported by most apps or by Bad Elf receivers.
+> A Bluetooth pairing will result in two COM ports. The first is for outgoing connections (from the Windows device to the GNSS receiver), and is the one that apps should use.  The second COM port is for incoming connections (from the GNSS receiver to Windows).  This flow is not supported by any apps or Bad Elf receivers, so the 2nd COM port should be ignored.
 
 Once paired via Bluetooth, or connected via USB cable, your app can access the external GNSS receiver in one of two ways:
 
@@ -34,7 +32,7 @@ Windows provides a [Location API](https://learn.microsoft.com/en-us/windows/win3
 
 To use Bad Elf GNSS receivers via the Windows Location API, a 3rd party utility app such as [GPSComplete](https://www.gpssensordrivers.com) is required. This utility will read the NMEA from the COM port and act as a GPS sensor for the Location API.
 
-In the case where you have multiple Windows apps that all need position data from the Bad Elf GNSS receiver, or need to also support the internal GPS, this method is often the best approach.
+In the case where you have multiple Windows apps that all need position data from the Bad Elf GNSS receiver, or need to also support the internal GPS, this method can be a good approach.
 
 ### 2. Direct App Connectivity to COM port
 
@@ -47,3 +45,4 @@ As mentioned above, your app should gracefully handle the case where the COM por
 
 Implementing logic to automatically re-open the COM port on app launch, or perdiocally attempting to re-open a dropped connection, can provide a great user experience.  However, you app should provide an away for the user to disable this logic in the case where they might be switching between data collection apps and don't want your app to get in the way.
 
+If Bluetooth is turned OFF, Windows will hide the COM ports entirely.  When turned back ON, the COM ports will appear again.
