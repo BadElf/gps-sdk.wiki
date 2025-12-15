@@ -32,7 +32,7 @@ For iOS/iPadOS app developers wanting to enable direct communications with our c
 
 ### Supported EAAccessory protocol strings
 
-#### Modern (preferred): **`com.bad-elf.gnss`**
+#### Modern (mandatory for new integrations): **`com.bad-elf.gnss`**
 
 Our Bad Elf Flex and Flex Mini receivers support the `com.bad-elf.gnss` protocol string, which will also be supported by all future Bad Elf receivers.  If available on the EAAccessory object, always use this protocol first.
 
@@ -89,7 +89,7 @@ $GPRMC,011449.00,A,3337.45759,N,11154.86471,W,0.254,,111225,,,A*6E
 
 Your app can calculate the estimated horizontal accuracy by multiplying the GGA.HDOP value (field 8) by 3.9 meters.  For vertical accuracy, just double the horizontal accuracy.  These values will match what is displayed on the LCD screen and in the Bad Elf GPS app.   
 
-> The legacy protocol is no longer being actively maintained or supported, so your app should always use the newer **`com.bad-elf.gnss`** protocol if it's available on the detected `EAAccessory`.
+> The legacy protocol is no longer being actively maintained or supported, so your app should always use the newer **`com.bad-elf.gnss`** protocol if it's available on the detected `EAAccessory`.  **We are only whitelisting new integrations for the legacy protocol on a case-by-base basis.  Please get in touch!**
 
 
 ### Pick a CoreLocation vs. External GNSS model
